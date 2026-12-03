@@ -1,69 +1,46 @@
 
 /**
- * @name Sakura Pink
+ * @name Cat Pink Background
  * @author Samet
  * @version 2.0
  */
 
-/* Sakura background */
+html, body {
+    background: transparent !important;
+}
+
 #app-mount {
+    background: transparent !important;
     position: relative !important;
-    isolation: isolate !important;
 }
 
 #app-mount::before {
     content: "";
     position: fixed;
     inset: 0;
+    z-index: 0;
 
     background-image: url("https://r.resimlink.com/PFhvE6.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
-    z-index: -1;
     pointer-events: none;
 }
 
-/* Pink colors */
+#app-mount > div {
+    position: relative;
+    z-index: 1;
+}
+
+/* Pink Discord */
 :root {
-    --background-primary: rgba(35, 15, 30, 0.55);
-    --background-secondary: rgba(45, 20, 38, 0.60);
-    --background-tertiary: rgba(25, 10, 22, 0.65);
+    --background-primary: rgba(35, 15, 30, 0.45);
+    --background-secondary: rgba(45, 20, 38, 0.55);
+    --background-tertiary: rgba(25, 10, 22, 0.60);
 
     --text-normal: #ffeaf4;
     --text-muted: #e5b5ca;
     --text-link: #ff9dcc;
-
     --brand-experiment: #ff9dcc;
-    --brand-experiment-560: #d95791;
-}
-
-/* Transparent Discord background */
-html,
-body,
-#app-mount {
-    background: transparent !important;
-}
-
-/* Pink sidebar */
-[class*="sidebar"] {
-    background: rgba(35, 15, 30, 0.65) !important;
-}
-
-/* Pink message area */
-main {
-    background: rgba(25, 10, 22, 0.30) !important;
-}
-
-/* Pink message box */
-[class*="channelTextArea"] {
-    background: rgba(35, 15, 30, 0.80) !important;
-    border: 1px solid #ff9dcc55 !important;
-    border-radius: 14px !important;
-}
-
-/* Pink links */
-a {
-    color: #ff9dcc !important;
 }
