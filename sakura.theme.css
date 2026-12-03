@@ -1,0 +1,339 @@
+```css
+/**
+ * @name Sakura Pink
+ * @author Samet
+ * @version 1.0
+ * @description Sakura temalı pembe Vencord Discord teması
+ */
+
+/* =========================================================
+   SAKURA BACKGROUND
+   ========================================================= */
+
+:root {
+    --sakura-background: url("https://r.resimlink.com/PFhvE6.jpg");
+
+    --sakura-pink: #ff9dcc;
+    --sakura-light: #ffc9e1;
+    --sakura-dark: #c94d87;
+    --sakura-purple: #9b6bd6;
+
+    --background-primary: rgba(30, 13, 24, 0.58);
+    --background-secondary: rgba(38, 16, 31, 0.62);
+    --background-secondary-alt: rgba(48, 19, 39, 0.65);
+    --background-tertiary: rgba(20, 9, 17, 0.72);
+
+    --channeltextarea-background: rgba(25, 10, 20, 0.75);
+
+    --text-normal: #ffeaf4;
+    --text-muted: #d6a5ba;
+    --text-link: #ff9dcc;
+
+    --header-primary: #fff1f8;
+    --header-secondary: #e5b5ca;
+
+    --interactive-normal: #f4bfd3;
+    --interactive-hover: #ffb0d2;
+    --interactive-active: #ff80b6;
+    --interactive-muted: #8e6378;
+
+    --background-modifier-hover: rgba(255, 157, 204, 0.12);
+    --background-modifier-active: rgba(255, 157, 204, 0.18);
+    --background-modifier-selected: rgba(255, 157, 204, 0.25);
+}
+
+
+/* =========================================================
+   ANA ARKA PLAN
+   ========================================================= */
+
+html,
+body,
+#app-mount {
+    background: transparent !important;
+}
+
+/*
+   Sakura resmini Discord'un en arkasına koyuyoruz.
+*/
+#app-mount::before {
+    content: "";
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-image: var(--sakura-background) !important;
+
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+
+    z-index: -100 !important;
+
+    pointer-events: none !important;
+}
+
+
+/* =========================================================
+   DISCORD KATMANLARI
+   ========================================================= */
+
+#app-mount > div,
+[class*="appMount"],
+[class*="layers"],
+[class*="layer"],
+[class*="container"] {
+    background-color: transparent !important;
+}
+
+
+/* =========================================================
+   SOL SUNUCU LİSTESİ
+   ========================================================= */
+
+nav {
+    background: rgba(18, 8, 16, 0.68) !important;
+}
+
+
+/* =========================================================
+   KANAL LİSTESİ
+   ========================================================= */
+
+[class*="sidebar"] {
+    background: rgba(30, 12, 25, 0.63) !important;
+}
+
+
+/* Kanal hover */
+
+[class*="modeSelectable"]:hover,
+[class*="modeUnread"]:hover {
+    background: rgba(255, 157, 204, 0.12) !important;
+}
+
+
+/* Seçili kanal */
+
+[class*="modeSelected"] {
+    background: rgba(255, 157, 204, 0.24) !important;
+}
+
+
+/* =========================================================
+   ANA MESAJ ALANI
+   ========================================================= */
+
+main {
+    background: rgba(20, 8, 17, 0.30) !important;
+}
+
+
+/* =========================================================
+   MESAJLAR
+   ========================================================= */
+
+[class*="messageContent"] {
+    color: #ffeaf4 !important;
+}
+
+
+/* Kullanıcı isimleri */
+
+[class*="username"] {
+    color: #ffb2d1 !important;
+}
+
+
+/* =========================================================
+   ÜST BAR
+   ========================================================= */
+
+header {
+    background: rgba(25, 10, 21, 0.55) !important;
+}
+
+
+/* =========================================================
+   MESAJ YAZMA ALANI
+   ========================================================= */
+
+[class*="channelTextArea"] {
+    background: rgba(25, 10, 21, 0.78) !important;
+
+    border: 1px solid rgba(255, 157, 204, 0.35) !important;
+
+    border-radius: 14px !important;
+}
+
+
+/* =========================================================
+   INPUT
+   ========================================================= */
+
+textarea {
+    color: #ffeaf4 !important;
+}
+
+
+/* =========================================================
+   BUTONLAR
+   ========================================================= */
+
+button:hover {
+    transition: 0.15s ease !important;
+
+    filter: brightness(1.15) !important;
+}
+
+
+/* Discord ana butonları */
+
+[class*="lookFilled"][class*="colorBrand"] {
+    background: linear-gradient(
+        135deg,
+        #ff9dcc 0%,
+        #d95791 100%
+    ) !important;
+
+    color: white !important;
+}
+
+
+/* =========================================================
+   LINKLER
+   ========================================================= */
+
+a {
+    color: #ff9dcc !important;
+}
+
+
+/* =========================================================
+   ARAMA KUTUSU
+   ========================================================= */
+
+[class*="searchBar"] {
+    background: rgba(20, 8, 17, 0.65) !important;
+
+    border: 1px solid rgba(255, 157, 204, 0.25) !important;
+}
+
+
+/* =========================================================
+   POPUP / MENÜLER
+   ========================================================= */
+
+[class*="menu"] {
+    background: rgba(35, 13, 29, 0.96) !important;
+
+    border: 1px solid rgba(255, 157, 204, 0.25) !important;
+
+    box-shadow:
+        0 10px 40px rgba(0, 0, 0, 0.45) !important;
+}
+
+
+/* =========================================================
+   AYARLAR
+   ========================================================= */
+
+[class*="standardSidebarView"],
+[class*="contentRegion"] {
+    background: rgba(25, 10, 21, 0.65) !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px !important;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(15, 6, 12, 0.45) !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        #ffc0dc,
+        #d95791
+    ) !important;
+
+    border-radius: 10px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff82b8 !important;
+}
+
+
+/* =========================================================
+   SELECTION
+   ========================================================= */
+
+::selection {
+    background: rgba(255, 157, 204, 0.45) !important;
+
+    color: white !important;
+}
+
+
+/* =========================================================
+   KOD BLOKLARI
+   ========================================================= */
+
+code,
+[class*="codeBlock"] {
+    background: rgba(18, 7, 15, 0.82) !important;
+
+    border: 1px solid rgba(255, 157, 204, 0.18) !important;
+}
+
+
+/* =========================================================
+   HOVER EFEKTLERİ
+   ========================================================= */
+
+[class*="interactive"]:hover {
+    color: #ffafd0 !important;
+}
+
+
+/* =========================================================
+   SAKURA PEMBE PARLAMA
+   ========================================================= */
+
+[class*="selected"] {
+    box-shadow:
+        inset 2px 0 0 #ff9dcc !important;
+}
+
+
+/* =========================================================
+   PROFİL / KULLANICI PANELLERİ
+   ========================================================= */
+
+[class*="panels"] {
+    background: rgba(22, 8, 17, 0.72) !important;
+}
+
+
+/* =========================================================
+   DM LİSTESİ
+   ========================================================= */
+
+[class*="privateChannels"] {
+    background: rgba(30, 12, 25, 0.60) !important;
+}
+
+
+/* =========================================================
+   SON
+   ========================================================= */
+```
