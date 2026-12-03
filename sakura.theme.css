@@ -14,25 +14,28 @@ html, body {
     position: relative !important;
 }
 
+#app-mount {
+    position: relative !important;
+    background: transparent !important;
+}
+
 #app-mount::before {
     content: "";
     position: fixed;
     inset: 0;
-    z-index: 0;
 
-    background-image: url("https://r.resimlink.com/PFhvE6.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background: url("https://r.resimlink.com/PFhvE6.jpg")
+        center center / cover no-repeat fixed !important;
 
-    pointer-events: none;
+    z-index: 0 !important;
+    pointer-events: none !important;
 }
 
+/* Discord içerikleri resmin üzerinde kalsın */
 #app-mount > div {
     position: relative;
     z-index: 1;
 }
-
 /* Pink Discord */
 :root {
     --background-primary: rgba(35, 15, 30, 0.45);
